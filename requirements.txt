@@ -1,0 +1,5 @@
+ollama
+transformers
+tensorflow
+torch
+tf_keras
